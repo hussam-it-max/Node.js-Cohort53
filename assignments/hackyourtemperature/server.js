@@ -21,5 +21,5 @@ app.set("view engine", "hbs");
 app.set("views", path.join(__dirname, "views"));
 
 app.listen(PORT, () => {
-  console.log(`server is running on prot ${PORT}`);
+  console.log(`server is running prot  ${PORT}`);
 });
